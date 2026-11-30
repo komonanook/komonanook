@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Komo 👋
 
-<!--
-**komonanook/komonanook** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer with a background in backend development and distributed systems.
 
-Here are some ideas to get you started:
+I'm interested in building reliable AI agents and understanding the infrastructure that powers them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔍 Areas of interest
+
+- Agent Runtime & Infrastructure
+- Tool calling, context management, and durable execution
+- LLM inference and serving
+
+## 🛠️ Background & languages
+
+- Backend services and distributed systems
+- Java · Go · TypeScript · Python
+
+## 📚 Currently learning
+
+- Exploring Pi and Apache Maka to understand agent architecture
+- Learning about model serving, inference performance, and observability
+
+## 🌱 What I care about
+
+Building practical systems, understanding how they work, and sharing what I learn along the way.
